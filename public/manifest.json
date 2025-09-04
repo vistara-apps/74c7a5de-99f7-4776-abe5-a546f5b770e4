@@ -1,0 +1,14 @@
+{
+  "name": "YieldTip",
+  "description": "YieldTip is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://74c7a5de-99f7-4776-abe5-a546f5b770e4.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "YieldTip",
+      "description": "YieldTip is a Base Mini App built with Zara.",
+      "url": "https://74c7a5de-99f7-4776-abe5-a546f5b770e4.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

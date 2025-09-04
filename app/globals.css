@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 240 20% 15%;
+  --accent: 40 95% 55%;
+  --primary: 250 70% 60%;
+  --surface: 240 20% 20%;
+  --text-primary: 0 0% 95%;
+  --text-secondary: 0 0% 70%;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: hsl(var(--bg));
+  color: hsl(var(--text-primary));
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--surface));
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-lg py-md rounded-md font-medium transition-all duration-base ease-custom hover:opacity-90 active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface text-text-primary px-lg py-md rounded-md font-medium transition-all duration-base ease-custom hover:bg-opacity-80 active:scale-95;
+    border-color: hsl(var(--surface));
+  }
+  
+  .btn-outline {
+    @apply border border-primary text-primary px-lg py-md rounded-md font-medium transition-all duration-base ease-custom hover:bg-primary hover:text-white active:scale-95;
+  }
+  
+  .card {
+    @apply bg-surface rounded-lg p-lg shadow-card transition-all duration-base ease-custom;
+    border-color: hsl(var(--surface));
+  }
+  
+  .card-elevated {
+    @apply card hover:shadow-xl hover:-translate-y-1;
+  }
+  
+  .input {
+    @apply bg-surface border border-surface rounded-md px-md py-md text-text-primary placeholder-text-secondary focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-base ease-custom;
+  }
+}

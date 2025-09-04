@@ -24,7 +24,8 @@
     "lucide-react": "^0.263.1",
     "date-fns": "^2.30.0",
     "recharts": "^2.8.0",
-    "clsx": "^2.0.0"
+    "clsx": "^2.0.0",
+    "pino-pretty": "^11.0.0"
   },
   "devDependencies": {
     "@types/node": "^20",
